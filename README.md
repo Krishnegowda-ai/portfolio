@@ -83,5 +83,5 @@ I’m passionate about leveraging **Generative AI** to build scalable, real-worl
 
 ---
 
-✨ *“AI isn’t just the future — it’s the present we’re building intelligently.”*  
+
 — **Krishnegowda S P**
