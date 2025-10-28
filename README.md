@@ -78,7 +78,7 @@ I’m passionate about leveraging **Generative AI** to build scalable, real-worl
 ## 🤝 Connect with Me  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishnegowdasp)  
-[![GitHub](https://github.com/Krishnegowda-ai/portfolio/edit/main/README.md)  
+[![GitHub](https://github.com/dashboard)  
 [![Gmail](mailto:krishnegowdasp7@gmail.com)  
 
 ---
